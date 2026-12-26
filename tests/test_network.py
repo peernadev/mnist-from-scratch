@@ -1,6 +1,6 @@
 import random
 import unittest
-from neural_network_two.network_model.network import *
+from mnist_from_scratch.network import *
 
 class TestNetwork(unittest.TestCase):
     def test_one_input_one_output_network(self):

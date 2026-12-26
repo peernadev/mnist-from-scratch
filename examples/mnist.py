@@ -1,6 +1,7 @@
 import random
-from neural_network_two.network_model.network import NeuralNetwork
-from neural_network_two.math_formulas.math_formulas import *
+from mnist_from_scratch.network import NeuralNetwork
+from mnist_from_scratch.activations import *
+from mnist_from_scratch.losses import *
 import math
 
 # my_network = NeuralNetwork([1, 3, 3, 3, 3, 1], Sigmoid())

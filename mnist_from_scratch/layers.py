@@ -1,5 +1,5 @@
-from neural_network_two.data_structures.data_structures import *
-from neural_network_two.math_formulas.math_formulas import *
+from mnist_from_scratch.linalg import *
+from mnist_from_scratch.activations import *
 import random
 
 class Neuron:

@@ -1,5 +1,5 @@
 import unittest
-from neural_network_two.data_structures.data_structures import *
+from mnist_from_scratch.linalg import *
 
 class VectorTests(unittest.TestCase):
     def test_empty_vector_has_zero_size(self):

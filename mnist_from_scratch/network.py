@@ -1,5 +1,6 @@
-from neural_network_two.network_structures.network_structures import *
-from neural_network_two.math_formulas.math_formulas import *
+from mnist_from_scratch.layers import *
+from mnist_from_scratch.activations import *
+from mnist_from_scratch.losses import *
 
 class NeuralNetwork:
     def __init__(self, layers_size_list: list, default_non_linearization_func: callable):

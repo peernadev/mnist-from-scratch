@@ -1,5 +1,6 @@
 import unittest
-from neural_network_two.math_formulas.math_formulas import *
+from mnist_from_scratch.activations import *
+from mnist_from_scratch.losses import *
 
 class CostFunctionTests(unittest.TestCase):
     def test_cost_function_on_one_output_vector(self):

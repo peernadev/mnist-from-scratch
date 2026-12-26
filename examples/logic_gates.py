@@ -1,7 +1,8 @@
 import random
 
-from neural_network_two.network_model.network import NeuralNetwork
-from neural_network_two.math_formulas.math_formulas import *
+from mnist_from_scratch.network import NeuralNetwork
+from mnist_from_scratch.activations import *
+from mnist_from_scratch.losses import *
 
 network = NeuralNetwork([2,4,2], Sigmoid())
 network.set_layer_non_linearization(1, ReLU())
